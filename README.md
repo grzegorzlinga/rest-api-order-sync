@@ -99,3 +99,12 @@ Webhook
 - Workflow design
 - Automation architecture
 
+## Workflow Screenshots
+
+### Main Workflow
+
+![Main Workflow](rest-api-order-sync-workflow.png)
+
+### Retry Worker
+
+![Retry Worker](retry-worker-workflow.png)
