@@ -2,6 +2,8 @@
 
 Production-style order synchronization workflow built with **Make**, **Supabase**, **HTTP APIs**, **JSON**, **Routers**, and **Error Handling**.
 
+![REST API Order Sync architecture](architecture-diagram.png)
+
 ## Overview
 
 This project simulates a real-world integration where customer orders are synchronized from a source API to a destination API.
